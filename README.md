@@ -156,6 +156,23 @@ MissionControl_V2/
 Mission logs and performance records are generated automatically
 during application execution.
 
+
+## Application Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Mission Status
+![Mission Status](screenshots/mission-status.png)
+
+### Randomized Emergency Event
+![Mission Event](screenshots/mission-event.png)
+
+### Successful Mission
+![Mission Success](screenshots/mission-success.png)
+
+
+
 ## Future Enhancements
 
 - Graphical user interface
