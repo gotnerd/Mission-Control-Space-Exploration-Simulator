@@ -1,0 +1,29 @@
+# CLion IDE configuration
+.idea/
+*.iml
+
+# CMake build directories and generated files
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled executables and object files
+MissionControl_V2
+*.exe
+*.out
+*.o
+*.obj
+
+# Generated mission data
+missionlog.txt
+mission_performance.txt
+
+# macOS system files
+.DS_Store
+
+#Local backup copies
+* copy.cpp
+* copy.txt
